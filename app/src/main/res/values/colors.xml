@@ -1,0 +1,15 @@
+<resources>
+    <color name="key_bg_light">#FFFFFFFF</color>
+    <color name="key_bg_dark">#FF2D2F33</color>
+    <color name="key_special_light">#FFDDE2EA</color>
+    <color name="key_special_dark">#FF3A3D42</color>
+    <color name="keyboard_bg_light">#FFE8EBF0</color>
+    <color name="keyboard_bg_dark">#FF1C1E22</color>
+    <color name="key_text_light">#FF1A1A1A</color>
+    <color name="key_text_dark">#FFF2F2F2</color>
+    <color name="accent">#FF4F8EF7</color>
+    <color name="accent_green">#FF4CAF7D</color>
+    <color name="suggestion_bg_light">#FFF5F6F8</color>
+    <color name="suggestion_bg_dark">#FF25272B</color>
+    <color name="ic_launcher_background">#FF4F8EF7</color>
+</resources>

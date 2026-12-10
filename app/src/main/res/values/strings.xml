@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">FlowKey</string>
+    <string name="settings_title">Настройки FlowKey</string>
+    <string name="subtype_ru">Русский</string>
+    <string name="subtype_en">English</string>
+    <string name="enable_keyboard">1. Включить клавиатуру</string>
+    <string name="choose_keyboard">2. Выбрать FlowKey</string>
+    <string name="open_settings">Настройки клавиатуры</string>
+    <string name="test_field_hint">Проверьте клавиатуру здесь…</string>
+    <string name="status_not_enabled">FlowKey ещё не включена в системе.</string>
+    <string name="status_enabled">FlowKey включена. Выберите её как текущую клавиатуру.</string>
+    <string name="status_ready">FlowKey активна и готова к вводу.</string>
+    <string name="sound_label">Звук клавиш</string>
+    <string name="vibration_label">Виброотклик</string>
+    <string name="dark_theme_label">Тёмная тема</string>
+    <string name="height_label">Высота клавиатуры</string>
+    <string name="height_small">Компактная</string>
+    <string name="height_medium">Средняя</string>
+    <string name="height_large">Высокая</string>
+    <string name="clipboard_label">Буфер обмена</string>
+    <string name="clipboard_empty">Буфер пуст</string>
+    <string name="suggestions_label">Подсказки</string>
+    <string name="about_beta">FlowKey Beta — приватная клавиатура с привычным RU/EN набором функций.</string>
+    <string name="voice_not_available">Голосовой ввод недоступен на этом устройстве</string>
+</resources>
