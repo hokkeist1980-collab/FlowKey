@@ -14,12 +14,16 @@
 - Экран включения клавиатуры и тестовое поле
 
 ## Сборка
-Требования: Android SDK, JDK 17 (подойдёт JBR от Android Studio).
+Требования: Android SDK, **JDK 17** (обязательно; JDK 21+ / Android Studio JBR 25 не подходят для этой версии Gradle).
 
 ```powershell
-$env:JAVA_HOME="C:\Program Files\Android\Android Studio\jbr"
+# Укажите путь к установленному JDK 17
+$env:JAVA_HOME="C:\Users\<user>\.gradle\jdks\eclipse_adoptium-17-amd64-windows.2"
+# или любой другой JDK 17
 .\gradlew.bat :app:assembleDebug
 ```
+
+> Примечание: проект фиксирует toolchain на JDK 17 (`kotlin.jvmToolchain(17)`), но локальный Gradle daemon всё равно должен запускаться на совместимом JDK.
 
 APK: `app/build/outputs/apk/debug/app-debug.apk`
 

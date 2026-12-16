@@ -59,7 +59,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Тест ввода"
+            android:text="@string/test_input_label"
             android:textStyle="bold"
             android:textSize="16sp" />
 

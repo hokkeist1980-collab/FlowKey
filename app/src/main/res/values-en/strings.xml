@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">FlowKey</string>
+    <string name="settings_title">FlowKey settings</string>
+    <string name="subtype_ru">Russian</string>
+    <string name="subtype_en">English</string>
+    <string name="enable_keyboard">1. Enable keyboard</string>
+    <string name="choose_keyboard">2. Choose FlowKey</string>
+    <string name="open_settings">Keyboard settings</string>
+    <string name="test_field_hint">Type here to test…</string>
+    <string name="test_input_label">Input test</string>
+    <string name="status_not_enabled">FlowKey is not enabled in system settings yet.</string>
+    <string name="status_enabled">FlowKey is enabled. Select it as the current keyboard.</string>
+    <string name="status_ready">FlowKey is active and ready.</string>
+    <string name="sound_label">Key sounds</string>
+    <string name="vibration_label">Vibration</string>
+    <string name="dark_theme_label">Dark theme</string>
+    <string name="height_label">Keyboard height</string>
+    <string name="height_small">Compact</string>
+    <string name="height_medium">Medium</string>
+    <string name="height_large">Tall</string>
+    <string name="clipboard_label">Clipboard</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="clipboard_clear">Clear clipboard</string>
+    <string name="clipboard_cleared">Clipboard cleared</string>
+    <string name="suggestions_label">Suggestions</string>
+    <string name="number_row_label">Number row</string>
+    <string name="about_beta">FlowKey Beta — a privacy-first keyboard with familiar RU/EN features.</string>
+    <string name="voice_not_available">Voice input is not available on this device</string>
+</resources>

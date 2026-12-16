@@ -7,6 +7,7 @@
     <string name="choose_keyboard">2. Выбрать FlowKey</string>
     <string name="open_settings">Настройки клавиатуры</string>
     <string name="test_field_hint">Проверьте клавиатуру здесь…</string>
+    <string name="test_input_label">Тест ввода</string>
     <string name="status_not_enabled">FlowKey ещё не включена в системе.</string>
     <string name="status_enabled">FlowKey включена. Выберите её как текущую клавиатуру.</string>
     <string name="status_ready">FlowKey активна и готова к вводу.</string>
@@ -19,7 +20,10 @@
     <string name="height_large">Высокая</string>
     <string name="clipboard_label">Буфер обмена</string>
     <string name="clipboard_empty">Буфер пуст</string>
+    <string name="clipboard_clear">Очистить буфер</string>
+    <string name="clipboard_cleared">Буфер очищен</string>
     <string name="suggestions_label">Подсказки</string>
+    <string name="number_row_label">Ряд цифр</string>
     <string name="about_beta">FlowKey Beta — приватная клавиатура с привычным RU/EN набором функций.</string>
     <string name="voice_not_available">Голосовой ввод недоступен на этом устройстве</string>
 </resources>

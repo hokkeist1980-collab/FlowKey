@@ -17,11 +17,15 @@ class SettingsActivity : AppCompatActivity() {
         val sound = findViewById<SwitchMaterial>(R.id.switchSound)
         val vib = findViewById<SwitchMaterial>(R.id.switchVibration)
         val dark = findViewById<SwitchMaterial>(R.id.switchDark)
+        val suggestions = findViewById<SwitchMaterial>(R.id.switchSuggestions)
+        val numberRow = findViewById<SwitchMaterial>(R.id.switchNumberRow)
         val heightGroup = findViewById<RadioGroup>(R.id.heightGroup)
 
         sound.isChecked = store.soundEnabled
         vib.isChecked = store.vibrationEnabled
         dark.isChecked = store.darkTheme
+        suggestions.isChecked = store.suggestionsEnabled
+        numberRow.isChecked = store.numberRowEnabled
 
         when (store.heightMode) {
             0 -> findViewById<RadioButton>(R.id.heightSmall).isChecked = true
@@ -32,6 +36,8 @@ class SettingsActivity : AppCompatActivity() {
         sound.setOnCheckedChangeListener { _, checked -> store.soundEnabled = checked }
         vib.setOnCheckedChangeListener { _, checked -> store.vibrationEnabled = checked }
         dark.setOnCheckedChangeListener { _, checked -> store.darkTheme = checked }
+        suggestions.setOnCheckedChangeListener { _, checked -> store.suggestionsEnabled = checked }
+        numberRow.setOnCheckedChangeListener { _, checked -> store.numberRowEnabled = checked }
         heightGroup.setOnCheckedChangeListener { _, checkedId ->
             store.heightMode = when (checkedId) {
                 R.id.heightSmall -> 0
